@@ -1,0 +1,17 @@
+.DS_Store
+*.swp
+*~
+*.log
+*.tmp
+.env
+.env.*
+.hustlemc/
+.uncap/
+__pycache__/
+*.pyc
+*.o
+*.ko
+*.bin
+*.dump
+captures/
+traces/
